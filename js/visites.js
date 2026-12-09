@@ -8,7 +8,7 @@
   document.head.appendChild(s);
   var el=document.getElementById('visites');
   if(!el||!window.fetch)return;
-  fetch('https://omstef26.goatcounter.com/counter/TOTAL.json')
+  fetch('https://omstef26.goatcounter.com/counter/TOTAL.json',{cache:'no-cache'})
     .then(function(r){return r.ok?r.json():Promise.reject()})
     .then(function(j){
       var n=j&&j.count;
