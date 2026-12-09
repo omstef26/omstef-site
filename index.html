@@ -156,6 +156,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li data-l="fr">💳 Sans abonnement</li><li data-l="en">💳 No subscription</li>
         <li data-l="fr">🔒 Vos données restent chez vous</li><li data-l="en">🔒 Your data stays yours</li>
         <li data-l="fr">💬 Réponse sous 5 jours</li><li data-l="en">💬 Reply within 5 days</li>
+        <li id="visites" hidden>🌍 <span data-l="fr"><b class="n"></b> visites au compteur</span><span data-l="en"><b class="n"></b> visits so far</span></li>
       </ul>
     </div>
     <div class="orbit" aria-hidden="true">
@@ -340,7 +341,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <span>© 2026 OMStef26 · <span data-l="fr">Fait avec soin en France</span><span data-l="en">Made with care in France</span></span>
+    <span>© 2026 OMStef26 · <span data-l="fr">Fait avec soin en France</span><span data-l="en">Made with care in France</span> · <span data-l="fr">Compteur de visites anonyme, sans cookie</span><span data-l="en">Anonymous visit counter, no cookies</span></span>
     <span><a href="/mentions-legales.html"><span data-l="fr">Mentions légales</span><span data-l="en">Legal notice</span></a> · <a href="/confidentialite.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></span>
   </div>
   <div class="wrap" style="margin-top:8px;font-size:.8rem">
@@ -361,5 +362,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 })();
 </script>
 <script src="/js/site.js" defer></script>
+<script src="/js/visites.js" defer></script>
 </body>
 </html>
